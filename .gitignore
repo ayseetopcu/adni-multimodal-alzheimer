@@ -1,0 +1,22 @@
+# ADNI data must never be committed (ADNI Data Use Agreement)
+data/
+*.csv
+!analysis/results/tabular_baselines.csv
+*.npy
+*.npz
+*.nii
+*.nii.gz
+*.dcm
+*.zip
+subject_ids.txt
+
+# trained weights (trained on ADNI)
+*.pt
+*.pth
+*.ckpt
+
+# python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
